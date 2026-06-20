@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In / Sign Up</title>
+    <style>
+        /* Light shiny green gradient background */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #A8E6CF, #56D364); /* Light shiny green */
+            color: white;
+        }
+
+        /* Form container */
+        .container {
+            width: 350px;
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1); /* Slight transparency */
+            backdrop-filter: blur(10px);
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        input, button {
+            margin: 8px 0;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        input {
+            background: white;
+            color: black;
+        }
+
+        button {
+            background: #008C45;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #006930;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2 id="title">Sign Up</h2>
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button onclick="handleAuth()">Done</button>
+        <p><a href="#" onclick="toggleForm()">Already have an account? Sign In</a></p>
+    </div>
+
+    <script>
+        let isSignUp = true;
+
+        function toggleForm() {
+            isSignUp = !isSignUp;
+            document.getElementById("title").innerText = isSignUp ? "Sign Up" : "Sign In";
+            document.getElementById("email").style.display = isSignUp ? "block" : "none";
+        }
+
+        function handleAuth() {
+            alert(isSignUp ? "Account created!" : "Login successful!");
+            window.location.href = "pro++.html"; // Redirect to your project page
+        }
+    </script>
+
+</body>
+</html>

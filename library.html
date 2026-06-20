@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>National Digital Library</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0; /* Remove default margin for full width */
+        }
+        
+        h1 {
+            font-size: 40px; /* Increased size */
+            font-weight: bold; /* Make it bold */
+            margin-bottom: 20px; /* Add space below */
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .image {
+            width: 100vw; /* Full width of viewport */
+            height: auto;
+            max-height: 90vh; /* Prevent excessive height */
+            border-radius: 10px;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .enter-button, .done-button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(45deg, #ff5733, #e91e63);
+            border: none;
+            cursor: pointer;
+            border-radius: 10px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .enter-button:hover, .done-button:hover {
+            background: linear-gradient(45deg, #3498db, #8e44ad);
+            transform: scale(1.05);
+        }
+    </style>
+    <script>
+        function openNDLI() {
+            window.open("https://ndl.iitkgp.ac.in/", "_blank"); // Opens NDLI in a new tab
+        }
+
+        function goToNextPage() {
+            window.location.href = "tq.html"; // Redirects to tq.html
+        }
+    </script>
+</head>
+<body>
+    <h1>National Digital Library of India</h1>
+
+    <button class="enter-button" onclick="openNDLI()">ENTER NOTES</button>
+
+    <div class="image-container">
+        <img class="image" src="https://content.jdmagicbox.com/v2/comp/hyderabad/41/040p5423741/catalogue/sridevi-womens-engineering-college-gandipet-hyderabad-colleges-wxcaz6.jpg" alt="Sridevi Women's Engineering College">
+    </div>
+
+    <button class="done-button" onclick="goToNextPage()">DONE</button>
+
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.Tech Syllabus</title>
+    <style>
+        /* General styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #0047AB;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+        nav a {
+            margin: 5px;
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #0047AB;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        nav a:hover {
+            background-color: #002D6E;
+        }
+        section {
+            display: none;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 80%;
+        }
+        section.active {
+            display: block;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #0047AB;
+            color: white;
+            margin-top: 20px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+        }
+        a.resource {
+            color: #0047AB;
+            text-decoration: none;
+        }
+        a.resource:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>B.tech Syllabus Notes</h1>
+    </header>
+    <nav>
+        <a onclick="showSection('first-year')">1st Year</a>
+        <a onclick="showSection('second-year')">2nd Year</a>
+        <a onclick="showSection('third-year')">3rd Year</a>
+        <a onclick="showSection('fourth-year')">4th Year</a>
+    </nav>
+    <main>
+        <!-- Sections for subjects will go here -->
+    </main>
+    <footer>
+        <p>&copy; Coding languages for beginners</p>
+    </footer>
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
+<section id="first-year">
+    <h2>1st Year Subjects</h2>
+    <ul>
+        <li><strong>HTML:</strong>
+            <a href="https://www.w3schools.com/html/" target="_blank" class="resource">W3Schools</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" class="resource">MDN</a>
+            <a href="https://freecodecamp.org/learn/responsive-web-design/" target="_blank" class="resource">freeCodeCamp</a>
+            <a href="https://html.com/" target="_blank" class="resource">HTML.com</a>
+        </li>
+        <li><strong>CSS:</strong>
+            <a href="https://www.w3schools.com/css/" target="_blank" class="resource">W3Schools</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" class="resource">MDN</a>
+            <a href="https://css-tricks.com/" target="_blank" class="resource">CSS-Tricks</a>
+            <a href="https://freecodecamp.org/learn/responsive-web-design/" target="_blank" class="resource">freeCodeCamp</a>
+        </li>
+        <li><strong>JavaScript:</strong>
+            <a href="https://www.w3schools.com/js/" target="_blank" class="resource">W3Schools</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" class="resource">MDN</a>
+            <a href="https://javascript.info/" target="_blank" class="resource">JavaScript.info</a>
+            <a href="https://freecodecamp.org/learn/javascript-algorithms-and-data-structures/" target="_blank" class="resource">freeCodeCamp</a>
+        </li>
+        <li><strong>Python:</strong>
+            <a href="https://www.python.org/" target="_blank" class="resource">Official Python</a>
+            <a href="https://www.programiz.com/python-programming" target="_blank" class="resource">Programiz</a>
+            <a href="https://realpython.com/" target="_blank" class="resource">Real Python</a>
+            <a href="https://freecodecamp.org/learn/scientific-computing-with-python/" target="_blank" class="resource">freeCodeCamp</a>
+        </li>
+        <li><strong>C:</strong>
+            <a href="https://www.tutorialspoint.com/cprogramming/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.geeksforgeeks.org/c-programming-language/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.learn-c.org/" target="_blank" class="resource">Learn-C.org</a>
+            <a href="https://www.programiz.com/c-programming" target="_blank" class="resource">Programiz</a>
+            <a href="https://www.programiz.com/c-programming" target="_blank" class="resource">Programiz</a>
+        </li>
+        <li><strong>Programming for Problem Solving (PPS):</strong>
+            <a href="https://mrcet.com/downloads/digital_notes/HS/R20/PROGRAMMING%20FOR%20PROBLEM%20SOLVING.pdf" target="_blank" class="resource">PPS Notes</a>
+            
+        </li>
+           
+
+ 
+    
+    </ul>
+</section>
+<section id="second-year">
+    <h2>2nd Year Subjects</h2>
+    <ul>
+        <li><strong>C++:</strong>
+            <a href="https://www.learncpp.com/" target="_blank" class="resource">Learn C++</a>
+            <a href="https://www.geeksforgeeks.org/c-plus-plus/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://cplusplus.com/" target="_blank" class="resource">Cplusplus.com</a>
+            <a href="https://www.programiz.com/cpp-programming" target="_blank" class="resource">Programiz</a>
+        </li>
+        <li><strong>Java:</strong>
+            <a href="https://www.oracle.com/java/" target="_blank" class="resource">Oracle Java</a>
+            <a href="https://www.w3schools.com/java/" target="_blank" class="resource">W3Schools</a>
+            <a href="https://www.geeksforgeeks.org/java/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/java/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+        </li>
+        <li><strong>Data Structures:</strong>
+            <a href="https://www.geeksforgeeks.org/data-structures/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/data_structures_algorithms/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.freecodecamp.org/news/data-structures/" target="_blank" class="resource">freeCodeCamp</a>
+            <a href="https://www.javatpoint.com/data-structure-tutorial" target="_blank" class="resource">JavaTpoint</a>
+        </li>
+        <li><strong>Algorithms:</strong>
+            <a href="https://www.khanacademy.org/computing/computer-science/algorithms" target="_blank" class="resource">Khan Academy</a>
+            <a href="https://www.geeksforgeeks.org/fundamentals-of-algorithms/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/design_and_analysis_of_algorithms/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.javatpoint.com/algorithm-tutorial" target="_blank" class="resource">JavaTpoint</a>
+        </li>
+    </ul>
+</section>
+<section id="third-year">
+    <h2>3rd Year Subjects</h2>
+    <ul>
+        <li><strong>Operating Systems:</strong>
+            <a href="https://www.geeksforgeeks.org/operating-system/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/operating_system/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://cs50.harvard.edu/college/2023/spring/os/" target="_blank" class="resource">CS50 Operating Systems</a>
+            <a href="https://www.udacity.com/course/introduction-to-operating-systems--ud923" target="_blank" class="resource">Udacity</a>
+        </li>
+        <li><strong>Database Management Systems:</strong>
+            <a href="https://www.geeksforgeeks.org/dbms/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/dbms/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.javatpoint.com/dbms-tutorial" target="_blank" class="resource">JavaTpoint</a>
+            <a href="https://www.freecodecamp.org/news/learn-sql/" target="_blank" class="resource">freeCodeCamp</a>
+        </li>
+        <li><strong>Networking:</strong>
+            <a href="https://www.geeksforgeeks.org/computer-network-tutorials/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/computer_network/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.coursera.org/learn/computer-networking" target="_blank" class="resource">Coursera</a>
+            <a href="https://www.javatpoint.com/computer-network-tutorial" target="_blank" class="resource">JavaTpoint</a>
+        </li>
+        <li><strong>Compiler Design:</strong>
+            <a href="https://www.geeksforgeeks.org/compiler-design/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.tutorialspoint.com/compiler_design/index.htm" target="_blank" class="resource">TutorialsPoint</a>
+            <a href="https://www.javatpoint.com/compiler-design-tutorial" target="_blank" class="resource">JavaTpoint</a>
+            <a href="https://www.coursera.org/learn/compiler-design" target="_blank" class="resource">Coursera</a>
+        </li>
+    </ul>
+</section>
+<section id="fourth-year">
+    <h2>4th Year Subjects</h2>
+    <ul>
+        <li><strong>Artificial Intelligence:</strong>
+            <a href="https://www.geeksforgeeks.org/artificial-intelligence/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.coursera.org/specializations/ai-for-everyone" target="_blank" class="resource">Coursera</a>
+            <a href="https://www.udacity.com/course/intro-to-artificial-intelligence--cs271" target="_blank" class="resource">Udacity</a>
+            <a href="https://www.edx.org/course/artificial-intelligence-ai" target="_blank" class="resource">edX</a>
+        </li>
+        <li><strong>Machine Learning:</strong>
+            <a href="https://www.geeksforgeeks.org/machine-learning/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://www.coursera.org/specializations/machine-learning" target="_blank" class="resource">Coursera</a>
+            <a href="https://www.udemy.com/course/machinelearning/" target="_blank" class="resource">Udemy</a>
+            <a href="https://www.edx.org/course/machine-learning" target="_blank" class="resource">edX</a>
+        </li>
+        <li><strong>Cloud Computing:</strong>
+            <a href="https://www.geeksforgeeks.org/cloud-computing/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://aws.amazon.com/what-is-cloud-computing/" target="_blank" class="resource">AWS</a>
+            <a href="https://www.coursera.org/specializations/cloud-computing" target="_blank" class="resource">Coursera</a>
+            <a href="https://www.edx.org/course/cloud-computing" target="_blank" class="resource">edX</a>
+        </li>
+        <li><strong>Big Data:</strong>
+            <a href="https://www.geeksforgeeks.org/big-data/" target="_blank" class="resource">GeeksforGeeks</a>
+            <a href="https://hadoop.apache.org/" target="_blank" class="resource">Apache Hadoop</a>
+            <a href="https://www.coursera.org/specializations/big-data" target="_blank" class="resource">Coursera</a>
+            <a href="https://www.edx.org/course/big-data" target="_blank" class="resource">edX</a>
+        </li>
+    </ul>
+</section>
+    </main>
+    <footer>
+        <p>&copy; B.tech Notes</p>
+    </footer>
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+<!-- Button to navigate to Library Page -->
+<button class="enter-button" onclick="openLibraryPage()">Enter Notes</button>
+
+<script>
+    function openLibraryPage() {
+        window.location.href = "library.html"; // Redirects to Library page
+    }
+</script>
+
+<style>
+    .enter-button {
+        margin-top: 20px;
+        padding: 15px 30px;
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+        background: linear-gradient(45deg, #27ae60, #2ecc71);
+        border: none;
+        cursor: pointer;
+        border-radius: 10px;
+        text-transform: uppercase;
+        transition: 0.4s;
+    }
+
+    .enter-button:hover {
+        background: linear-gradient(45deg, #3498db, #8e44ad);
+        transform: scale(1.05);
+    }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+

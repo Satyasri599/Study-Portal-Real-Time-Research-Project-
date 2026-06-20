@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sridevi Women's Engineering College</title>
+    <style>
+        body {
+            background-color: #7b5544; /* Dark peach brown background */
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            position: relative;
+            animation: fadeInMagic 3s infinite alternate ease-in-out;
+            opacity: 0;
+        }
+        @keyframes fadeInMagic {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        .enter-button {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(45deg, #ff5733, #e91e63);
+            border: none;
+            cursor: pointer;
+            border-radius: 10px;
+            text-transform: uppercase;
+            transition: 0.4s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .enter-button:hover {
+            background: linear-gradient(45deg, #3498db, #8e44ad);
+            transform: scale(1.1);
+        }
+    </style>
+    <script>
+        function openSignPage() {
+            window.location.href = "sign.html"; // Redirects to sign.html instead of pro++.html
+        }
+    </script>
+</head>
+<body>
+    <div class="logo">SRIDEVI WOMEN'S ENGINEERING COLLEGE</div>
+    <button class="enter-button" onclick="openSignPage()">Enter</button> <!-- Redirects to sign.html -->
+</body>
+</html>
